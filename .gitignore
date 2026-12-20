@@ -1,0 +1,48 @@
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+secrets*.yml
+secrets*.yaml
+
+# Dados do aplicativo e backups
+/data/
+/stock-data/
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.bak
+*.backup
+*.dump
+*.log
+logs/
+
+# Python, ferramentas e editores
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Arquivos locais de desenvolvimento e pacotes gerados
+/work/
+/outputs/
+/.codex/
+*.zip
