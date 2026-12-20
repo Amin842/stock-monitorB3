@@ -2,6 +2,10 @@
 
 Stock Monitor é uma aplicação web para acompanhar cotações de ativos brasileiros, configurar alertas de preço e consultar dividendos, JCP e rendimentos. O serviço funciona em segundo plano em Docker e envia notificações pelo Telegram. A interface permite administrar ativos, alertas e configurações pelo navegador.
 
+> **Aviso sobre o projeto**
+>
+> Não sou programador e tenho conhecimentos básicos na área. Esta aplicação foi desenvolvida praticamente 100% com inteligência artificial (IA). Recomendo revisar a configuração e testar o projeto no seu próprio ambiente antes de utilizá-lo.
+
 ## Funcionalidades
 
 - Cadastro, edição, pausa, reativação e exclusão de ações, FIIs, ETFs e BDRs.
